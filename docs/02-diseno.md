@@ -28,7 +28,9 @@
 
 | Parte | Qué contiene | Requisitos que cubre |
 |---|---|---|
-| [RELLENAR] | | |
+| Backend | La base de datos y la lógica | RF-02 guardar fuentes, RF-03 registrar cambios (guardar histórico), en parte RF-04 registrar intereses |
+| Frontend | La interfaz web y la interacción con el usuario | RF-01 listar videojuegos, RF-02 visualizar fuentes, en parte RF-04 registrar intereses |
+| Moderación | Los sistemas y medidas de moderación para la inserción de fuentes y gestión de usuarios | RF-02 guardar fuentes, RF-03 registrar cambios |
 
 ## 4. Objetivos y alcance (CE 2d)
 
