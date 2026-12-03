@@ -28,7 +28,7 @@
 
 | Parte | Qué contiene | Requisitos que cubre |
 |---|---|---|
-| Backend | La base de datos y la lógica | RF-02 guardar fuentes, RF-03 registrar cambios (guardar histórico), en parte RF-04 registrar intereses |
+| Registro de fuentes | La base de datos y la lógica | RF-02 guardar fuentes, RF-03 registrar cambios (guardar histórico), en parte RF-04 registrar intereses |
 | Frontend | La interfaz web y la interacción con el usuario | RF-01 listar videojuegos, RF-02 visualizar fuentes, en parte RF-04 registrar intereses |
 | Moderación | Los sistemas y medidas de moderación para la inserción de fuentes y gestión de usuarios | RF-02 guardar fuentes, RF-03 registrar cambios |
 
@@ -36,11 +36,14 @@
 
 | Objetivo | Cómo se mide |
 |---|---|
-| OBJ-01 [RELLENAR] | |
+| OBJ-01 · Guardar al menos 1 fuente de información ligada a un videojuego específico | Una prueba que añada una fuente de información al perfil de un videojuego y compruebe que se ha añadido |
+| OBJ-02 · Permitir que cada usuario guarde hasta 20 (valor provisional, 20 en total entre juegos y desarrolladores) juegos y desarrolladores en los que estén interesados | Una prueba que compruebe que se rechaza el número 21 |
+| OBJ-03 · Registrar al menos 1 cambio al modificar una fuente para un videojuego | Una prueba que comprueba que ha aparecido un registro nuevo en el histórico al modificar una fuente |
+| OBJ-04 · Juntar al menos 10 (valor provisional) fuentes de información generales en un sitio centralizado para usuarios interesados en videojuegos | La cantidad de fuentes recopiladas en el sitio web |
 
 | Entra en el proyecto | No entra (y por qué) |
 |---|---|
-| [RELLENAR] | |
+| OBJ-01, OBJ-02 y OBJ-03 | OBJ-04: no es parte de la funcionalidad de la aplicación y consiste principalmente en recopilar fuentes, de lo que se encargarán los usuarios a lo largo del tiempo |
 
 ## 5. Recursos (CE 2e)
 
@@ -60,11 +63,14 @@
 
 ```mermaid
 flowchart LR
-    U["[Persona que lo usa]"] -->|"[qué hace]"| S["[Mi aplicación]"]
-    S -->|"[para qué]"| E["[Servicio externo]"]
+    V["Visitante"] -->|"consulta juegos y fuentes"| G["GameFeeds"]
+    U["Usuario registrado"] -->|"añade fuentes y guarda intereses"| G
+    A["Administrador"] -->|"modera fuentes y usuarios"| G
+    G -->|"lee feeds RSS"| R["Feeds RSS (Steam)"]
+    G -->|"envía la newsletter"| M["Servicio de correo"]
 ```
 
-**Cómo leerlo:** [RELLENAR: 1 o 2 frases]
+**Cómo leerlo:** Los visitantes y los usuarios registrados usan GameFeeds; los administradores moderan lo que se publica. La aplicación lee los feeds RSS de Steam y envía la newsletter por correo a quien la haya aceptado.
 
 ### 8.2 Partes de la aplicación, datos e interfaz
 
