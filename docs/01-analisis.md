@@ -72,10 +72,10 @@ GameFeeds adopta el tipo de proyecto de **aplicación web de seguimiento y agreg
 
 ### Objetivos
 
-- **OBJ-01** · Juntar al menos 10 (valor provisional) fuentes de información generales en un sitio centralizado para usuarios interesados en videojuegos, medido con la cantidad de fuentes recopiladas en el sitio web.
+- **OBJ-01** · Guardar al menos 1 fuente de información ligada a un videojuego específico, medido por una prueba que añada una fuente de información al perfil de un videojuego y compruebe que se ha añadido.
 - **OBJ-02** · Permitir que cada usuario guarde hasta 20 (valor provisional, 20 en total entre juegos y desarrolladores) juegos y desarrolladores en los que estén interesados, medido con una prueba que compruebe que se rechaza el número 21.
-- **OBJ-03** · Mostrar al menos 1 aviso en la página cuando cambia una fuente, medido con una prueba que comprueba que ha aparecido un aviso al modificar una fuente.
-- **OBJ-04** · Guardar al menos 1 fuente de información ligada a un videojuego específico, medido por una prueba que añada una fuente de información al perfil de un videojuego y compruebe que se ha añadido.
+- **OBJ-03** · Registrar al menos 1 cambio al modificar una fuente para un videojuego, medido con una prueba que comprueba que ha aparecido un registro nuevo en el histórico al modificar una fuente.
+- **OBJ-04** · Juntar al menos 10 (valor provisional) fuentes de información generales en un sitio centralizado para usuarios interesados en videojuegos, medido con la cantidad de fuentes recopiladas en el sitio web.
 
 ### Requisitos
 
@@ -93,13 +93,13 @@ GameFeeds adopta el tipo de proyecto de **aplicación web de seguimiento y agreg
 
 | Objetivo | Requisito | Caso de uso | Pantalla o endpoint | Prueba o indicador |
 |---|---|---|---|---|
-| OBJ-01 | RF-01 | pendiente | pendiente | pendiente |
+| OBJ-04 | RF-01 | pendiente | pendiente | pendiente |
 | OBJ-01 | RNF-01 | pendiente | pendiente | pendiente |
 | OBJ-02 | RF-04 | pendiente | pendiente | pendiente |
 | OBJ-02 | RNF-02 | pendiente | pendiente | pendiente |
 | OBJ-03 | RF-03 | pendiente | pendiente | pendiente |
-| OBJ-04 | RF-01 | pendiente | pendiente | pendiente |
-| OBJ-04 | RF-02 | pendiente | pendiente | pendiente |
+| OBJ-01 | RF-01 | pendiente | pendiente | pendiente |
+| OBJ-01 | RF-02 | pendiente | pendiente | pendiente |
 
 ## 5. Obligaciones fiscales, laborales y de prevención (CE 1g)
 
